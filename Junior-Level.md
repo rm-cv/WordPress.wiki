@@ -51,3 +51,9 @@ The attachment template is used when viewing a single attachment like an image, 
 The image attachment template is a more specific version of attachment.php and is used when viewing a single image attachment. If not present, WordPress will use attachment.php instead.
 #### 404.php
 The 404 template is used when WordPress cannot find a post, page, or other content that matches the visitor’s request.
+## Template hierarchy
+### Front Page display
+1. **front-page.php** – Used for both “your latest posts” or “a static page” as set in the front page displays section of Settings → Reading.
+2. **home.php** – If WordPress cannot find front-page.php and “your latest posts” is set in the front page displays section, it will look for home.php. Additionally, WordPress will look for this file when the posts page is set in the front page displays section.
+3. **page.php** – When “front page” is set in the front page displays section.
+4. **index.php** – When “your latest posts” is set in the front page displays section but home.php does not exist or when front page is set but page.php does not exist.
