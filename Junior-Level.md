@@ -136,6 +136,9 @@ https://developer.wordpress.org/themes/basics/template-tags/
 #### Complete list of Template Tags
 https://developer.wordpress.org/themes/references/list-of-template-tags/
 ### Conditional Tags
+
+https://developer.wordpress.org/themes/basics/conditional-tags/
+
 Conditional Tags can be used in your Template Files to alter the display of content depending on the conditions that the current page matches. They tell WordPress what code to display under specific conditions. Conditional Tags usually work with PHP if /else Conditional Statements.
 
 The code begins by checking to see if a statement is true or false. If the statement is found to be true, the first set of code is executed. If it’s false, the first set of code is skipped, and the second set of code (after the else) is executed instead.
