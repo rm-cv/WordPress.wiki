@@ -124,3 +124,12 @@ The 404 template is used when WordPress cannot find a post, page, or other conte
 2. embed-{post-type}.php – If the post type is product, WordPress would look for embed-product.php.
 3. embed.php – WordPress then falls back to embed.php.
 4. Finally, WordPress ultimately falls back to its own wp-includes/theme-compat/embed.php template.
+## Template tags, conditional tags
+### Template Tags
+Template tags are used within themes to retrieve content from your database. The content could be anything from a blog title to a complete sidebar. Template tags are the preferred method to pull content into your theme because:
+
+* they can print dynamic content;
+* they can be used in multiple theme files; and
+* they separate the theme into smaller, more understandable, sections.
+#### What is a Template Tag?
+https://developer.wordpress.org/themes/basics/template-tags/
