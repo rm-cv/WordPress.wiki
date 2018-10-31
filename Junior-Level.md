@@ -1,4 +1,4 @@
-https://developer.wordpress.org/
+https://developer.wordpress.org/, https://wp-kama.ru/handbook/wordpress
 ## **Template structure**
 
 ### Common WordPress template files
@@ -152,3 +152,10 @@ The code begins by checking to see if a statement is true or false. If the state
 - ...
 
 ## Taxonomies, terms and post formats
+https://developer.wordpress.org/themes/basics/categories-tags-custom-taxonomies/, 
+
+https://wp-kama.ru/id_8218/taksonomii-v-wordpress.html
+## Child theme concept
+https://developer.wordpress.org/themes/advanced-topics/child-themes/
+
+https://wp-kama.ru/id_6235/dochernie-temy-wordpress.html
